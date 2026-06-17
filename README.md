@@ -1,6 +1,6 @@
 # BJTU2026-AlgorithmLecture6-VisualizedDS
 
-以浏览器方式打开并运行.html文件即可。
+以浏览器打开.html文件即可。
 
 可视化了ST表、树状数组、线段树三种数据结构
 
